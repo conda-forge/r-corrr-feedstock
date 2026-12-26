@@ -3,7 +3,7 @@
 
 package:
   name: r-corrr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 386487d585db9504178b05270fb327d5e0cb742a68d6dd7136a61535ac22f11a
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
